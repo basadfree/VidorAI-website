@@ -20,5 +20,8 @@
   "dependencies": {
     "@vercel/postgres": "^0.10.0",
     "formidable": "^3.5.4"
+  },
+  "overrides": {
+    "ws": "^8.23.0"
   }
 }
